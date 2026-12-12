@@ -1,0 +1,10 @@
+python-docx
+PyMuPDF
+ebooklib
+beautifulsoup4
+lxml
+mobi
+striprtf
+odfpy
+charset-normalizer
+Pillow
