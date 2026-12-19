@@ -4,7 +4,11 @@
 Программа создана специально для наведения порядка в домашних электронных библиотеках, предпродажной вёрстки авторских рукописей и подготовки текстов к комфортному прослушиванию через голосовые движки (**TTS**).
 
 ---
-<img width="550" height="622" alt="screenshot" src="https://github.com/user-attachments/assets/eab0dd5c-a645-4ec4-8dff-a01a7056d3fa" />
+[главное.bmp](https://github.com/user-attachments/files/36588381/default.bmp)
+
+[окно сверки.bmp](https://github.com/user-attachments/files/36588398/default.bmp)
+
+
 ---
 
 # 📚 КнигоЧист v7.3
