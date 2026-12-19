@@ -4,9 +4,9 @@
 Программа создана специально для наведения порядка в домашних электронных библиотеках, предпродажной вёрстки авторских рукописей и подготовки текстов к комфортному прослушиванию через голосовые движки (**TTS**).
 
 ---
-[главное.bmp](https://github.com/user-attachments/files/36588381/default.bmp)
+<img width="809" height="930" alt="главное" src="https://github.com/user-attachments/assets/e5d8b797-d730-4126-ac43-250ca1716877" />
 
-[окно сверки.bmp](https://github.com/user-attachments/files/36588398/default.bmp)
+<img width="1178" height="796" alt="окно сверки" src="https://github.com/user-attachments/assets/dc8aaade-cc5d-402a-8197-ac53da4edf13" />
 
 
 ---
